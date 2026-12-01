@@ -1,0 +1,12 @@
+{
+  "$declared": {
+    "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
+  },
+  "nixpkgs": {
+    "type": "tarball",
+    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1132319.e713fda5ec9f/nixexprs.tar.xz?lastModified=1795911899&rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
+    "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+    "narHash": "sha256-SBSMjrMszjivAkz/ppocNu6AF7GIxCeLJvV/V5C1fTg=",
+    "lastModified": 1795911899
+  }
+}

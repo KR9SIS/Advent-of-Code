@@ -4,3 +4,5 @@ example.txt
 tries.txt
 **/answers.txt
 **/.vscode/**
+
+.direnv
